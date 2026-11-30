@@ -99,13 +99,8 @@ currently:
 </a>
 <a href="https://github.com/alaemaghchich/ft_printf-1337-42" target="_blank">
   <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/74c7be03-a4de-42ac-acfb-8510ff0ee4b3" />
-</a>
-<a herf="https://github.com/alaemaghchich/get_next_line-42-1337" target="_blank">
-  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/a4266ad2-db22-4e69-a3f6-1f2c79858fc7" />
-</a>
-<a herf="https://github.com/alaemaghchich/push_swap-1337--42-network-" target="_blank">
-  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/249041a6-3a9c-4df0-8868-b084599e3885" />
-</a>
+[![get_next_line](https://github.com/user-attachments/assets/a4266ad2-db22-4e69-a3f6-1f2c79858fc7)](https://github.com/alaemaghchich/get_next_line-42-1337)
+[![push_swap](https://github.com/user-attachments/assets/249041a6-3a9c-4df0-8868-b084599e3885)](https://github.com/alaemaghchich/push_swap-1337--42-network-)
 
 
 
