@@ -34,6 +34,8 @@
 
 <h2 align="center">👑 About Me</h2>
 
+[![Elite 1337 rank](https://www.elite-1337.app/api/card/272798.svg?t=fj33TLT-WuWIWeR98whnqjYzRXA1Y-MIRmkQO88Rhiw&theme=black&accent=sky&font=lucida)](https://www.elite-1337.app)
+
 ```yaml
 name:      Alae Maghchich
 title:     Architect in Digital Technology
